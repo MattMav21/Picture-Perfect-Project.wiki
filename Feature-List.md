@@ -15,24 +15,22 @@
     * Searching the picture database through tags
 
 ## Posting Pictures:
-    * Users can post pictures.
-    * Users can associate tags with these pictures. (ex: A picture of a cat may have a "cat" tag)
-    * Users can comment on pictures.
+  * Users can post pictures.
+  * Users can associate tags with these pictures. (ex: A picture of a cat may have a "cat" tag)
+  * Users can comment on pictures.
     
 
 ## Creating Albums:
-    * Users will be able to create collections (albums) of pictures that they upload.
-    * Users will be able to tag the albums with various terms.
-    * Users will be able to comment on albums.
-    * User-Specific Actions:
-    * 
+  * Users will be able to create collections (albums) of pictures that they upload.
+  * Users will be able to tag the albums with various terms.
+  * Users will be able to comment on albums.
 
 ## Commenting
-    * Users will be able to comment on both pictures and albums.
+  * Users will be able to comment on both pictures and albums.
 
 ## Tagging
-    * Users will be able to tag the pictures that they upload.
-    * Users will be able to tag the albums of photos that they create.
+  * Users will be able to tag the pictures that they upload.
+  * Users will be able to tag the albums of photos that they create.
 
 ## User-Specific Actions:
     * If a picture is associated with a certain user, only that user can delete the picture and tags associated with it.
