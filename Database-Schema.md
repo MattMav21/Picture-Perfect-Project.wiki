@@ -1,1 +1,1 @@
-![The Schema](authenticate-me/backend/assets/Screen Shot 2021-01-23 at 4.38.59 PM.png)![](file:///Users/matthewhasan/Desktop/Screen%20Shot%202021-01-23%20at%204.38.59%20PM.png)
+![The Schema](authenticate-me/backend/assets/Screen Shot 2021-01-23 at 4.38.59 PM.png?raw=true)![]
