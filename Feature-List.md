@@ -15,7 +15,7 @@
     * Searching the picture database through tags
 
 ## Posting Pictures:
-  * Users can post pictures.
+  * Users can publicly upload pictures.
   * Users can associate tags with these pictures. (ex: A picture of a cat may have a "cat" tag)
   * Users can comment on pictures.
     
