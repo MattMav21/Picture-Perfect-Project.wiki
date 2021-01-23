@@ -6,9 +6,10 @@
 ## User Accounts
   * Create new account
   * Login & logout of existing account
+##
     * If you are not a logged-in user, you will only be able to do the following:
-      * Viewing any pictures on the site
-      * Searching the picture database through tags
+      * View any pictures on the site
+      * Search the picture database through tags
 
 ## Posting Pictures
   * Users can publicly upload pictures.
