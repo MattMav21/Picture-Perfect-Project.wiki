@@ -85,6 +85,20 @@
   *   belongsToOne Picture (foreign key: pictureId)
 
 ----------
+# Album_Comments
+| Column Name | Data Type | Details |
+| ----------- | ----------- |  ----------- |
+| id | integer | not null, primary key |
+| albumId | string | not null |
+| commentId | string | not null |
+| createdAt | datetime 	| not null |
+| updatedAt | datetime 	| not null |
+
+* Sequelize Associations
+  *   belongsToOne Album (foreign key: albumId)
+  *   belongsToOne Comment (foreign key: commentId)
+
+----------
 # Picture_Comments
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
