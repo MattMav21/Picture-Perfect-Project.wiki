@@ -18,7 +18,8 @@
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
-| tags | string | not null |
+| title | string | not null |
+| description | string | not null |
 | userId | integer | not null |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
@@ -36,6 +37,8 @@
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
 | imageLink | string | not null |
+| title | string | not null |
+| description | string | not null |
 | userId | string | not null |
 | albumId | string | not null |
 | createdAt | datetime 	| not null |
