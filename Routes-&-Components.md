@@ -1,4 +1,5 @@
-GET ROUTES
+GET ROUTES:
+
 "/"
 <MainPage />
 - Contains all uploaded pictures
