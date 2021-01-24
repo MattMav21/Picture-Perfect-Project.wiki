@@ -18,8 +18,8 @@
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
-| title | string | not null |
-| description | string | not null |
+| title | string | |
+| description | string | |
 | userId | integer | not null |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
@@ -37,8 +37,8 @@
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
 | imageLink | string | not null |
-| title | string | not null |
-| description | string | not null |
+| title | string | |
+| description | string | |
 | userId | string | not null |
 | albumId | string | not null |
 | createdAt | datetime 	| not null |
@@ -103,6 +103,7 @@
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
+| query | string | not null |
 | albumId | string | not null |
 | pictureId | string | not null |
 | createdAt | datetime 	| not null |
