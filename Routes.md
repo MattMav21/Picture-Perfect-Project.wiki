@@ -7,7 +7,6 @@ GET ROUTES
 <UserPage />
 - Contains user info for a specific user
 
-(Add 2 more pieces)
 "/pictures/:pictureId"
 <Picture />
 - Contains information for a picture, including the optional title of the picture, the picture itself, the optional description of the picture, who uploaded it, and all of the tags and comments associated with it.
