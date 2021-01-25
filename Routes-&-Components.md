@@ -45,7 +45,7 @@ PATCH ROUTES
 - How a user can edit their comment on a picture
 
 "/albums/:albumId/comments/:commentId"
-`<EditCommentsForm />`
+`<EditCommentForm />`
 - How a user can edit their comment on an album.
 
 "/pictures/:pictureId"
