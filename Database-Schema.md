@@ -21,7 +21,7 @@
 | imageLink | string | not null |
 | title | string | |
 | description | string | |
-| userId | string | not null |
+| userId | integer | not null |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 
@@ -57,8 +57,8 @@
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
-| albumId | string | not null |
-| pictureId | string | not null |
+| albumId | integer | not null |
+| pictureId | integer | not null |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 
