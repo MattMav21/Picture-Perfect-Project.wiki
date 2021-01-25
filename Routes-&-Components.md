@@ -16,7 +16,7 @@ GET ROUTES:
 `<Album />`
 - Contains information for an album, including the name of the album, the user that created the album, all of the pictures of the album.
 
-"/search/:tagValue/
+"/search/:tagValue/"
 `<SearchByTags />`
 - How users will be able to search the sites database with specific tags.
 - Can be triggered by either using search bar or by clicking on tags.
