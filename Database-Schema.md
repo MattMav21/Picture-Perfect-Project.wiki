@@ -1,4 +1,4 @@
-# Users
+# 1. Users
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
@@ -14,7 +14,28 @@
   *   hasMany Comments (foreign key: userId)
 
 ----------
-# Albums
+# 2. Pictures
+| Column Name | Data Type | Details |
+| ----------- | ----------- |  ----------- |
+| id | integer | not null, primary key |
+| imageLink | string | not null |
+| title | string | |
+| description | string | |
+| userId | string | not null |
+| createdAt | datetime 	| not null |
+| updatedAt | datetime 	| not null |
+
+* Sequelize Associations
+  *   hasMany Comments (foreign key: pictureId)
+  *   hasMany Picture_Comments (foreign key: pictureId)
+  *   hasMany Tags (foreign key: pictureId)
+  *   hasMany Album_Pictures (foreign key: pictureId)
+  *   belongsToOne User (foreign key: userId)
+  *   belongsToMany Albums (foreign key: albumId)
+
+
+----------
+# 3. Albums
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
@@ -29,30 +50,23 @@
   *   hasMany Pictures (foreign key: albumId)
   *   hasMany Album_Pictures (foreign key: albumId)
   *   hasMany Tags (foreign key: albumId)
-  *   belongsTo User (foreign key: userId)
+  *   belongsToOne User (foreign key: userId)
 
 ----------
-# Pictures
+# 4. Album_Pictures
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
-| imageLink | string | not null |
-| title | string | |
-| description | string | |
-| userId | string | not null |
 | albumId | string | not null |
+| pictureId | string | not null |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 
 * Sequelize Associations
-  *   hasMany Comments (foreign key: pictureId)
-  *   hasMany Picture_Comments (foreign key: pictureId)
-  *   hasMany Tags (foreign key: pictureId)
-  *   hasMany Album_Pictures (foreign key: pictureId)
-  *   belongsToOne User (foreign key: userId)
-  *   belongsToMany Albums (foreign key: albumId)
+  *   belongsToOne Album (foreign key: albumId)
+  *   belongsToOne Picture (foreign key: pictureId)
 
-----------
+------------
 # Comments
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
@@ -67,20 +81,6 @@
 * Sequelize Associations
   *   hasMany Picture_Comments (foreign key: commentId)
   *   belongsToOne User (foreign key: userId)
-  *   belongsToOne Album (foreign key: albumId)
-  *   belongsToOne Picture (foreign key: pictureId)
-
-----------
-# Album_Pictures
-| Column Name | Data Type | Details |
-| ----------- | ----------- |  ----------- |
-| id | integer | not null, primary key |
-| albumId | string | not null |
-| pictureId | string | not null |
-| createdAt | datetime 	| not null |
-| updatedAt | datetime 	| not null |
-
-* Sequelize Associations
   *   belongsToOne Album (foreign key: albumId)
   *   belongsToOne Picture (foreign key: pictureId)
 
