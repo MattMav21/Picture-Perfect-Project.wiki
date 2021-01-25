@@ -55,3 +55,22 @@ PATCH ROUTES
 "albums/:albumId"
 `<EditAlbum />`
 - How a user can edit the title, description, and tags of the album.
+
+-------------
+# ROUTERS:
+* /users
+* /pictures
+* /albums
+* /search
+--------------
+# COMPONENTS:
+* MainPaige
+* UserPage
+* Picture
+* Album
+* SearchByTags
+* PictureUploadForm
+* PostComment
+* EditCommentForm
+* EditPicture
+* EditAlbum
