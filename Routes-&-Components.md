@@ -29,6 +29,10 @@ POST ROUTES:
 `<PictureUploadForm />`
 - How users will be able to post their pictures to the main stream.
 
+"/albums/"
+`<CreateAlbum />`
+- How users will be able to create an album.
+
 "/pictures/:pictureId/comments"
 `<PostComment />`
 - How users can post comments to a picture.
@@ -70,6 +74,7 @@ PATCH ROUTES
 * Album
 * SearchByTags
 * PictureUploadForm
+* CreateAlbum
 * PostComment
 * EditCommentForm
 * EditPicture
